@@ -52,6 +52,11 @@
 
 <div align="center">
 
+<!-- ═══════ CUSTOM 3D SVG TECH STACK ═══════ -->
+<img src="https://raw.githubusercontent.com/srinivas-105/srinivas-105/main/3d-tech-stack.svg" width="100%"/>
+
+<br><br>
+
 <!-- ═══════ 3D ROTATING TECH SPHERE ═══════ -->
 <img src="https://raw.githubusercontent.com/omidnikrah/omidnikrah/master/gif.gif" width="500"/>
 
